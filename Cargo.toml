@@ -1,0 +1,14 @@
+[package]
+name = "system-metrics"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+thiserror = "2.0.3"
+tokio = { version = "1.41.1", features = ["full"] }
+serde = { version = "1.0.197", features = ["derive"] }
+systemd-zbus = "0.3"
+zbus = "4"
+simple-telemetry = { path = "../simple-telemetry" }
+toml = "0.8.19"
+procfs = "0.17.0"
